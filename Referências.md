@@ -1,10 +1,10 @@
 # 📖 REFERÊNCIAS
 
-**[PRESSMAN]**, Roger S; MAXIM, Bruce R. Engenharia de software: uma abordagem profissional. 8. ed. Porto Alegre: McGraw Hill, 2016. xxviii, 940 p. ISBN: 9788580555332.
+**[PRESSMAN]()**, Roger S; MAXIM, Bruce R. Engenharia de software: uma abordagem profissional. 8. ed. Porto Alegre: McGraw Hill, 2016. xxviii, 940 p. ISBN: 9788580555332.
 
-**[SOMMERVILLE]**, Ian. Engenharia de Software. 9.ed. São Paulo: Pearson, 2011. 529 p. ISBN: 9788579361081
+**[SOMMERVILLE]()**, Ian. Engenharia de Software. 9.ed. São Paulo: Pearson, 2011. 529 p. ISBN: 9788579361081
 
-**[VALENTE]**, Marco Tulio. 2020. Engenharia de Software Moderna: Princípios e Práticas para Desenvolvimento de Software com Produtividade (1st. ed.). Independente.
+**[VALENTE]()**, Marco Tulio. 2020. Engenharia de Software Moderna: Princípios e Práticas para Desenvolvimento de Software com Produtividade (1st. ed.). Independente.
 
 
 # 🔗 OUTRAS LEITURAS

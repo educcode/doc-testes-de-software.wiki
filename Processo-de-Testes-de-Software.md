@@ -1,0 +1,1 @@
+Testes de software fazem parte de um processo amplo de **Verificação** e **Validação** (V&V). Esse processo tem por objetivo evidenciar se o software atende as expectativas de funcionalidades desejadas. Nesse sentido, V&V procura _"estabelecer a confiança de que o sistema de software é adequado para a finalidade"_ [SOMMERVILLE]().

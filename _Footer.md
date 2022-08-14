@@ -1,0 +1,2 @@
+⚠️ Esse repositório contém artefatos utilizados em contextos pedagógicos destinados a alunos de pós-graduação das áreas de TECNOLOGIA DA INFORMAÇÃO e/ou ENGENHARIA DE SOFTWARE. Nesse sentido, esses artefatos e aplicações da forma como estão aqui registrados devem ser
+considerados como material utilizados para fins didáticos. Portanto, não representam uma sugestão ou insumo que deva ser aplicada em soluções reais da forma como estão dispostos.
